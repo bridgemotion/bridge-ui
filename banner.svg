@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="Bridge UI. A clean, fast home screen for Android">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#1B1040"/><stop offset="1" stop-color="#3B34C4"/></linearGradient><linearGradient id="i" x2="0" y2="1"><stop stop-color="#4FB0FF"/><stop offset="1" stop-color="#3B34C4"/></linearGradient></defs>
+<rect width="1280" height="360" rx="36" fill="url(#b)"/>
+<svg x="84" y="80" width="200" height="200" viewBox="20 20 68 68"><rect x="20" y="20" width="68" height="68" rx="16" fill="url(#i)"/><g fill="none" stroke="#fff" stroke-linecap="round"><path stroke-width="7" d="M28 67Q54 27 80 67M25 67H83"/><path stroke-width="3.5" d="M41 52V67M54 47V67M67 52V67"/></g></svg>
+<g fill="#fff" font-family="Inter,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"><text x="336" y="168" font-size="84" font-weight="700" letter-spacing="-3">Bridge UI</text><text x="340" y="222" font-size="33" opacity=".86">A clean, fast home screen for Android</text><text x="340" y="274" font-size="25" font-weight="600" opacity=".72">Free  ·  No ads  ·  No tracking  ·  5 languages  ·  Android 8+</text></g>
+</svg>
